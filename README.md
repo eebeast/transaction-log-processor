@@ -88,3 +88,11 @@ You are given a **transaction log file** (`transactions.json`) containing detail
 - **Shopping/Clothes**: $700.00
 - **Snacks**: $50.00
 - **Freelance**: $500.00
+
+## Project map
+
+| Path | Purpose |
+|---|---|
+| `data/` | Project directory |
+| `src/` | Application source code |
+| `test/` | Automated tests |
